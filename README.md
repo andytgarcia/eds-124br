@@ -18,3 +18,5 @@ Show What You Know: Explain Your Program - Conditional Loops: https://youtu.be/j
 Show What You Know: Explain Your Program - If-Else: https://youtu.be/zjqlq2qKy0Y
 
 Show What You Know: Explain Your Program - Nested If-Else: https://youtu.be/W1St_xAuvDQ
+
+Show What You Know: Explain Your Program - Compound Conditionals: https://youtu.be/xfCs-0fFJk0
