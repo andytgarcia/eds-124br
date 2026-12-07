@@ -22,3 +22,5 @@ Show What You Know: Explain Your Program - Nested If-Else: https://youtu.be/W1St
 Show What You Know: Explain Your Program - Compound Conditionals: https://youtu.be/xfCs-0fFJk0
 
 Show What You Know: Explain Your Program - Abstractions: https://youtu.be/ZvzZTv42yOk
+
+Show What You Know: Explain Your Program - Lists: https://youtu.be/NIzz5zasCTk
